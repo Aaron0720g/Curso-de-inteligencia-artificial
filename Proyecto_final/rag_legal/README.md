@@ -6,7 +6,7 @@ Aplicación de preguntas y respuestas sobre **términos y reglas legales en Méx
 ## Estructura
 
 ```text
-rag-app/
+rag_legal/
   app/                      Backend: API y etapas del pipeline RAG
     __init__.py             descripción del paquete
     config.py               lee .env y expone la configuración
